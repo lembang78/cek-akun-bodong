@@ -1,0 +1,1 @@
+{"description":"Cek skor risiko akun penjual Instagram sebelum transfer. Skor risiko, bukan vonis penipu.","engines":{"node":">=18"},"name":"cek-akun-bodong","private":true,"scripts":{"test":"node --test test/*.test.js"},"version":"1.0.0"}

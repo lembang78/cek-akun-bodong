@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cek Akun Bodong — Cek Risiko Akun Penjual Instagram</title>
+<meta name="description" content="Mau beli dari penjual Instagram? Cek dulu skor risikonya. Masukkan username, keluar skor 0–100 plus alasannya. Gratis, 5 detik.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cek Akun Bodong — Cek Risiko Akun Penjual Instagram">
+<meta property="og:description" content="Masukkan username penjual Instagram, keluar skor risiko 0–100 plus alasannya. Gratis, 5 detik. Skor risiko, bukan vonis penipu.">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cek Akun Bodong — Cek Risiko Akun Penjual Instagram">
+<meta name="twitter:description" content="Masukkan username penjual Instagram, keluar skor risiko 0–100 plus alasannya. Gratis, 5 detik.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23ffb703'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' font-family='sans-serif' font-weight='bold' fill='%2314232e'%3E%3F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div class="badge">🔎 Cek Akun Bodong</div>
+    <h1>Mau transfer ke penjual Instagram?<br>Cek dulu akunnya.</h1>
+    <p class="sub">Masukkan username penjualnya. Keluar <strong>skor risiko 0–100</strong> plus alasannya, dalam bahasa sederhana.</p>
+  </header>
+
+  <form id="form" autocomplete="off">
+    <label for="username">Username Instagram penjual</label>
+    <div class="row">
+      <span class="at">@</span>
+      <input id="username" name="username" type="text" inputmode="text" autocapitalize="none" autocorrect="off"
+             placeholder="nama.toko" maxlength="80" required>
+      <button id="btn" type="submit">Cek</button>
+    </div>
+    <p class="hint">Bisa juga tempel link profilnya, contoh: instagram.com/nama.toko</p>
+  </form>
+
+  <div class="examples">
+    <span>Coba contoh:</span>
+    <button type="button" class="chip" data-user="tokopedia">tokopedia</button>
+    <button type="button" class="chip" data-user="shopee_id">shopee_id</button>
+    <button type="button" class="chip" data-user="natgeo">natgeo</button>
+  </div>
+
+  <div id="status" class="status" hidden></div>
+
+  <section id="result" class="result" hidden>
+    <div class="card">
+      <div class="profile">
+        <img id="pic" alt="Foto profil" hidden>
+        <div>
+          <div id="pname" class="pname"></div>
+          <div id="puser" class="puser"></div>
+          <div id="pstats" class="pstats"></div>
+        </div>
+      </div>
+      <div class="scorebox">
+        <div id="score" class="score">–</div>
+        <div>
+          <div id="label" class="label"></div>
+          <div class="scorenote">skor risiko dari 100<br>(makin tinggi, makin berisiko)</div>
+        </div>
+      </div>
+      <div class="bar"><div id="barfill"></div></div>
+      <h2>Alasannya:</h2>
+      <ul id="reasons"></ul>
+      <p class="disclaimer">⚠️ Ini <strong>skor risiko, bukan vonis penipu</strong>. Skor tinggi artinya hati-hati dan cek lebih jauh, bukan bukti seseorang menipu. Skor rendah juga bukan jaminan aman — tetap pakai marketplace/rekber kalau bisa.</p>
+      <div class="share">
+        <span>Bagikan hasil ini:</span>
+        <div class="sharebtns">
+          <a id="share-x" target="_blank" rel="noopener">X</a>
+          <a id="share-wa" target="_blank" rel="noopener">WhatsApp</a>
+          <a id="share-tg" target="_blank" rel="noopener">Telegram</a>
+          <button type="button" id="copy">Salin link</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how">
+    <h2>Yang dicek apa saja?</h2>
+    <ul>
+      <li>Centang biru &amp; akun bisnis</li>
+      <li>Jumlah followers, following, dan postingan</li>
+      <li>Akun dikunci (private) atau terbuka</li>
+      <li>Link di bio: marketplace, WhatsApp saja, atau link tersembunyi</li>
+      <li>Pola username dan kata-kata janji berlebihan di bio</li>
+      <li>Kapan terakhir posting</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Dibuat untuk <a href="https://mindcase.co/break-the-feed" target="_blank" rel="noopener">Mindcase Break the Feed</a>. Data profil publik Instagram via Mindcase API.</p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
