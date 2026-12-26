@@ -84,10 +84,12 @@
 
     status.hidden = true;
     result.hidden = false;
+    window.mindcase?.finish();
     result.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   function check(username) {
+    window.mindcase?.start();
     btn.disabled = true;
     btn.textContent = 'Mengecek…';
     result.hidden = true;
